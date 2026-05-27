@@ -1,0 +1,7 @@
+# Generated BOM script output
+bom/generate_bom.py
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
